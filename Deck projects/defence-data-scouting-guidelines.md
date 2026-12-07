@@ -21,11 +21,12 @@ one install per classification level, export-controlled data, cleared FR / DE st
 6. Pressure test before sending (see rules below), then a separate internal list of inconsistencies.
 
 ## Workbook structure (client-facing)
-- **Read me**: scope, funnel in one line, tiers, technical terms, short notes (score, sources).
-  No internal methodology, no internal names.
+- **Read me**: title, scope (challenge + funnel in one line), tiers. Nothing else: no subtitle,
+  glossary, notes, internal methodology or internal names.
 - **Shortlist**: one row per vendor, by tier and rank. Columns: profile, what they do, fit, proof,
   deployment and security, people / clearance / export control, delivery and pilot, watch-outs,
-  questionnaire score, contact, deck / demo, sources.
+  contact, deck / demo, sources. A colour-coded coverage column next to the name (FULL / PARTIAL /
+  ADD-ON on the three steps clean / ingest / AI-ready). No questionnaire score.
 - **Capability matrix**: self-declared maturity of the 12 capabilities.
 - **Questionnaire answers**: raw answers, emails removed.
 - **Source log**: for every vendor and every Shortlist column, the source behind it.
@@ -45,7 +46,12 @@ one install per classification level, export-controlled data, cleared FR / DE st
 - Vendor demo apps built for us (not for the client) are not linked.
 - Emails are drafted by Claude and sent by the user.
 
+- Everything vendors say, in the questionnaire or on a call, is self-declared. Never write
+  'confirmed in call' or 'no call yet'; a call is not stronger evidence. Real examples from decks
+  are welcome, without a 'verified' label. Only shared documents could move a ranking.
+- Tiers follow the use case; inside a tier, FULL coverage always ranks above PARTIAL.
+
 ## Status (7 Dec 2026)
-- v3 of the workbook done and pressure-tested; internal inconsistencies document done (31 items).
+- v7 of the workbook done (pressure-tested from v3); internal inconsistencies document done (31 items).
 - Next: clarify the open contradictions with a few vendors, add missing call notes, review with the
   client on Thursday, then tell every vendor the outcome.
