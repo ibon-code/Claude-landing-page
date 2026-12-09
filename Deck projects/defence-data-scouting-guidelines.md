@@ -21,9 +21,11 @@ one install per classification level, export-controlled data, cleared FR / DE st
 6. Pressure test before sending (see rules below), then a separate internal list of inconsistencies.
 
 ## Workbook structure (client-facing)
-- **Read me**: title, scope (challenge + funnel in one line), 'How to read this file' (areas
-  assessed, tiers = use case, rank = fit, full coverage above partial, tabs), tiers. No subtitle,
-  glossary, internal methodology or internal names.
+- **Read me**: title, challenge, the scouting told as a funnel (screened, contacted, replied,
+  assessed, ranked: sell the size of the work), then 'How to read this file': three steps of the
+  challenge, three solution layers mapped to the steps (same names as the band rows in the
+  Shortlist), coverage column, ranking rule, sources, tabs. Never introduce a grouping in the
+  Read me that the Shortlist does not show with the same name. No subtitle, glossary or internal names.
 - **Shortlist**: one row per vendor, by tier and rank. Columns: profile, what they do, fit, proof,
   deployment and security, people / clearance / export control, delivery and pilot, watch-outs,
   contact, deck / demo, sources. A colour-coded coverage column next to the name (FULL / PARTIAL /
@@ -56,7 +58,17 @@ one install per classification level, export-controlled data, cleared FR / DE st
 - Unproven claims: 'self-declared, no evidence given', not 'clarify' or 'ask for evidence'.
 - Tiers follow the use case; inside a tier, FULL coverage always ranks above PARTIAL.
 
-## Status (7 Dec 2026)
-- v9 of the workbook done: all 31 internal inconsistencies resolved with the user's answers.
+- Before each client version, re-read every shared document end to end (decks page by page,
+  call transcripts, our own per-vendor notes, every link in the questionnaire, email
+  attachments): parallel sub-checks per vendor, then compare against the cells. Typical misses:
+  logos read as customers, vendor figures vs public articles, certifications still in audit,
+  connectors declared but absent from the vendor's own catalogue, LLM shown only with US models,
+  pilots that run on the vendor's SaaS, offices outside NATO.
+- Check the Drive copy for the user's own edits before rebuilding, and carry them into the code.
+- Internal findings that are not for the client (deck branded for a competitor, inconsistent
+  timelines told to vendors) go in the local note, not in the workbook.
+
+## Status (9 Dec 2026)
+- v10 of the workbook done: funnel storytelling, layers instead of tiers, full document re-check.
 - Next: clarify the open contradictions with a few vendors, add missing call notes, review with the
   client on Thursday, then tell every vendor the outcome.
