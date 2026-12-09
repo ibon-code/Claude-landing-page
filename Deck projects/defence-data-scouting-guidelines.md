@@ -21,8 +21,9 @@ one install per classification level, export-controlled data, cleared FR / DE st
 6. Pressure test before sending (see rules below), then a separate internal list of inconsistencies.
 
 ## Workbook structure (client-facing)
-- **Read me**: title, scope (challenge + funnel in one line), tiers. Nothing else: no subtitle,
-  glossary, notes, internal methodology or internal names.
+- **Read me**: title, scope (challenge + funnel in one line), 'How to read this file' (areas
+  assessed, tiers = use case, rank = fit, full coverage above partial, tabs), tiers. No subtitle,
+  glossary, internal methodology or internal names.
 - **Shortlist**: one row per vendor, by tier and rank. Columns: profile, what they do, fit, proof,
   deployment and security, people / clearance / export control, delivery and pilot, watch-outs,
   contact, deck / demo, sources. A colour-coded coverage column next to the name (FULL / PARTIAL /
@@ -49,9 +50,13 @@ one install per classification level, export-controlled data, cleared FR / DE st
 - Everything vendors say, in the questionnaire or on a call, is self-declared. Never write
   'confirmed in call' or 'no call yet'; a call is not stronger evidence. Real examples from decks
   are welcome, without a 'verified' label. Only shared documents could move a ranking.
+- When questionnaire and deck disagree, the deck wins (questionnaires tend to oversell); it is fine
+  to write 'deployments up to X (deck); self-declared up to Y'.
+- Funding: use the database figure (and name the database) rather than 'not disclosed'.
+- Unproven claims: 'self-declared, no evidence given', not 'clarify' or 'ask for evidence'.
 - Tiers follow the use case; inside a tier, FULL coverage always ranks above PARTIAL.
 
 ## Status (7 Dec 2026)
-- v7 of the workbook done (pressure-tested from v3); internal inconsistencies document done (31 items).
+- v9 of the workbook done: all 31 internal inconsistencies resolved with the user's answers.
 - Next: clarify the open contradictions with a few vendors, add missing call notes, review with the
   client on Thursday, then tell every vendor the outcome.
